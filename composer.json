@@ -1,0 +1,5 @@
+{
+  "name": "anjararabetsi-alt/projet-duo",
+  "description": "Cooperative de livraison a moto - Antananarivo (TP S3)",
+  "require": { "php": ">=8.0", "flightphp/core": "^3.0" }
+}
